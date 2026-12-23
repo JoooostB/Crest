@@ -34,8 +34,8 @@ public sealed class ShortcutMenu {
             ShortcutCommand.ClearOtherTabs, ShortcutCommand.ClearAllTabs, ShortcutCommand.ArchiveTab],
         [ShortcutCommand.PreviousTab, ShortcutCommand.NextTab, ShortcutCommand.MostRecentTab,
             ShortcutCommand.MostRecentTabBackward],
-        [ShortcutCommand.SplitWithNextTab, ShortcutCommand.FocusNextSplitCard, ShortcutCommand.FocusPreviousSplitCard,
-            ShortcutCommand.MoveSplitCardLeft, ShortcutCommand.MoveSplitCardRight, ShortcutCommand.RemoveTabFromSplit,
+        [ShortcutCommand.SplitWithNewTab, ShortcutCommand.SplitWithNextTab, ShortcutCommand.FocusNextSplitCard,
+            ShortcutCommand.FocusPreviousSplitCard, ShortcutCommand.MoveSplitCardLeft, ShortcutCommand.MoveSplitCardRight, ShortcutCommand.RemoveTabFromSplit,
             ShortcutCommand.SeparateSplitTabs],
         Numbered(NumberedSelectionTarget.Tab)
     ]);
