@@ -222,9 +222,6 @@ public sealed partial class BrowserContractsTests {
         Assert.Equal(TabPlacement.Current, device.Authority.Current.Space(spaceId)!.Tabs.Single(tab => tab.Id == startPageId).Placement);
     }
 
-    /// Moving a split card left/right honors reading direction: left steps
-    /// toward the head in LTR and toward the tail in RTL (from
-    /// `BrowserSplitCardMoveDirection.memberOffset(layoutDirection:)`).
     /// Split With New Tab asks the window for its palette only while the shown tab's split can take another card: not
     /// from a Start Page, and not from a split of four.
     [Fact]
@@ -250,6 +247,9 @@ public sealed partial class BrowserContractsTests {
         Assert.Empty(Asked());
     }
 
+    /// Moving a split card left/right honors reading direction: left steps
+    /// toward the head in LTR and toward the tail in RTL (from
+    /// `BrowserSplitCardMoveDirection.memberOffset(layoutDirection:)`).
     [Fact]
     public void MoveSplitCardLeftAndRightFollowReadingDirectionInLtrAndRtlLayouts() {
         var session = SavedSession().Document["session"]!;

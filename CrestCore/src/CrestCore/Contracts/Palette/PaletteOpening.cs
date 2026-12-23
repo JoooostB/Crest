@@ -89,7 +89,8 @@ public sealed class PaletteOpening {
 
     /// Whether the origin and its platform offer this alternate. The surface's default needs no keys, so it is none.
     internal bool IsAlternate(DevicePlatform platform, PaletteOrigin origin) =>
-        Modifiers != ShortcutModifiers.None && this != origin.Surface.DefaultOpening && origin.Surface.OffersAlternateOpenings && offered(platform, origin);
+        Modifiers != ShortcutModifiers.None && this != origin.Surface.DefaultOpening
+        && origin.Surface.OffersAlternateOpenings && offered(platform, origin);
 
     private static bool OffersTabOpening(DevicePlatform platform, PaletteOrigin origin) =>
         origin.TabId is not null || platform.Palette.OffersTabOpeningWithoutSource;

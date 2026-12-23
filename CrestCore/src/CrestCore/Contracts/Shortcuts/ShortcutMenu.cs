@@ -35,8 +35,8 @@ public sealed class ShortcutMenu {
         [ShortcutCommand.PreviousTab, ShortcutCommand.NextTab, ShortcutCommand.MostRecentTab,
             ShortcutCommand.MostRecentTabBackward],
         [ShortcutCommand.SplitWithNewTab, ShortcutCommand.SplitWithNextTab, ShortcutCommand.FocusNextSplitCard,
-            ShortcutCommand.FocusPreviousSplitCard, ShortcutCommand.MoveSplitCardLeft, ShortcutCommand.MoveSplitCardRight, ShortcutCommand.RemoveTabFromSplit,
-            ShortcutCommand.SeparateSplitTabs],
+            ShortcutCommand.FocusPreviousSplitCard, ShortcutCommand.MoveSplitCardLeft, ShortcutCommand.MoveSplitCardRight,
+            ShortcutCommand.RemoveTabFromSplit, ShortcutCommand.SeparateSplitTabs],
         Numbered(NumberedSelectionTarget.Tab)
     ]);
     public static readonly ShortcutMenu Spaces = new(name: "spaces", title: "Spaces", symbol: "rectangle.3.group", groups: [

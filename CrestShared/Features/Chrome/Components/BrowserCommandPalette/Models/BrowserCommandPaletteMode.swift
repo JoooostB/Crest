@@ -1,8 +1,8 @@
 import Foundation
 
 /// What opened the palette: a new tab, a new tab beside the shown one in
-/// Split View, or editing the address of the tab a
-/// window shows, which starts the query at that address.
+/// Split View, or editing the address of the tab a window shows, which starts
+/// the query at that address.
 enum BrowserCommandPaletteMode: Equatable, Hashable, Sendable {
     case newTab
     case newSplit
